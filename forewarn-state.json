@@ -2890,5 +2890,17 @@
     "result": "skipped",
     "tested_at": "2026-11-28T09:43:02.877Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/46131735047"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18782|57abd3b75a71a1ba3b0056ea1ee5c7c9d343f25e": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18782,
+    "pr_sha": "57abd3b75a71a1ba3b0056ea1ee5c7c9d343f25e",
+    "pr_title": "refactor(classes): do not pass computed keys assigned once before the class",
+    "pr_url": "https://github.com/babel/babel/pull/18782",
+    "result": "skipped",
+    "tested_at": "2026-11-29T09:45:49.487Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/46248957208"
   }
 }
