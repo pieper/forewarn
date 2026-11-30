@@ -2902,5 +2902,17 @@
     "result": "skipped",
     "tested_at": "2026-11-29T09:45:49.487Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/46248957208"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18769|40eccdc3144ea5ab0e325eea6aaf13b784872508": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18769,
+    "pr_sha": "40eccdc3144ea5ab0e325eea6aaf13b784872508",
+    "pr_title": "fix(traverse): capture this/arguments/new.target of arrows in parameter lists",
+    "pr_url": "https://github.com/babel/babel/pull/18769",
+    "result": "skipped",
+    "tested_at": "2026-11-30T10:56:43.804Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/46404615185"
   }
 }
