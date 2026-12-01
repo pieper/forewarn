@@ -2914,5 +2914,17 @@
     "result": "skipped",
     "tested_at": "2026-11-30T10:56:43.804Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/46404615185"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18781|87fce1b017c2cd0890715884e61df50aad7f7749": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18781,
+    "pr_sha": "87fce1b017c2cd0890715884e61df50aad7f7749",
+    "pr_title": "fix(class-features): use per-iteration variables and improve scope registration",
+    "pr_url": "https://github.com/babel/babel/pull/18781",
+    "result": "skipped",
+    "tested_at": "2026-12-01T18:29:22.225Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/46715224421"
   }
 }
