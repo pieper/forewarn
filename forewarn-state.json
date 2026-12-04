@@ -2938,5 +2938,17 @@
     "result": "skipped",
     "tested_at": "2026-12-02T23:44:40.572Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/46997238494"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18118|9bee510ddcae02541d1481a652ca61523f35d5df": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18118,
+    "pr_sha": "9bee510ddcae02541d1481a652ca61523f35d5df",
+    "pr_title": "fix: evaluate computed __proto__ object key as an own property",
+    "pr_url": "https://github.com/babel/babel/pull/18118",
+    "result": "skipped",
+    "tested_at": "2026-12-04T02:47:51.505Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/47254231605"
   }
 }
