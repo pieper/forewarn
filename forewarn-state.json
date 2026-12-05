@@ -2950,5 +2950,17 @@
     "result": "skipped",
     "tested_at": "2026-12-04T02:47:51.505Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/47254231605"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18823|ee2b1e7027631cf3208517a874fd3164c9f60b10": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18823,
+    "pr_sha": "ee2b1e7027631cf3208517a874fd3164c9f60b10",
+    "pr_title": "ci: improve build performance",
+    "pr_url": "https://github.com/babel/babel/pull/18823",
+    "result": "skipped",
+    "tested_at": "2026-12-05T10:04:54.171Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/47507472427"
   }
 }
