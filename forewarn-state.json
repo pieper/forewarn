@@ -2962,5 +2962,17 @@
     "result": "skipped",
     "tested_at": "2026-12-05T10:04:54.171Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/47507472427"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18802|b8ddf0fc2c0db479b41b3cd2a37c0d388629c5c5": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18802,
+    "pr_sha": "b8ddf0fc2c0db479b41b3cd2a37c0d388629c5c5",
+    "pr_title": "refactor: optional chaining lowering",
+    "pr_url": "https://github.com/babel/babel/pull/18802",
+    "result": "skipped",
+    "tested_at": "2026-12-06T09:47:55.574Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/47634967780"
   }
 }
