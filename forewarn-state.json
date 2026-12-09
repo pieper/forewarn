@@ -2998,5 +2998,17 @@
     "result": "skipped",
     "tested_at": "2026-12-08T12:44:35.889Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/48062682344"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18528|8ce785f1d28f5961974dd402c66f1f18f074908a": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18528,
+    "pr_sha": "8ce785f1d28f5961974dd402c66f1f18f074908a",
+    "pr_title": "fix(generator): parenthesize string statements in directive position",
+    "pr_url": "https://github.com/babel/babel/pull/18528",
+    "result": "skipped",
+    "tested_at": "2026-12-09T14:08:42.509Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/48320104664"
   }
 }
