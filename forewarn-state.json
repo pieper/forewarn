@@ -3010,5 +3010,17 @@
     "result": "skipped",
     "tested_at": "2026-12-09T14:08:42.509Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/48320104664"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18702|bdb13d20c06e02c15de90fb2b8abad1f3b6bfe85": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18702,
+    "pr_sha": "bdb13d20c06e02c15de90fb2b8abad1f3b6bfe85",
+    "pr_title": "chore: use the pnpm node linker",
+    "pr_url": "https://github.com/babel/babel/pull/18702",
+    "result": "skipped",
+    "tested_at": "2026-12-10T16:17:43.122Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/48590685452"
   }
 }
