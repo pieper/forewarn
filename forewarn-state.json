@@ -3022,5 +3022,17 @@
     "result": "skipped",
     "tested_at": "2026-12-10T16:17:43.122Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/48590685452"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18578|74cca678c5dcb97c6ea86085e741e38771467969": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18578,
+    "pr_sha": "74cca678c5dcb97c6ea86085e741e38771467969",
+    "pr_title": "fix(regenerator): hoist destructuring variable declarations",
+    "pr_url": "https://github.com/babel/babel/pull/18578",
+    "result": "skipped",
+    "tested_at": "2026-12-12T16:24:06.265Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/48997184552"
   }
 }
