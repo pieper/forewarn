@@ -3034,5 +3034,17 @@
     "result": "skipped",
     "tested_at": "2026-12-12T16:24:06.265Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/48997184552"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18934|59316b5b345c17abece9a85d80c7b824c59ad923": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18934,
+    "pr_sha": "59316b5b345c17abece9a85d80c7b824c59ad923",
+    "pr_title": "fix: read iterator return methods only once",
+    "pr_url": "https://github.com/babel/babel/pull/18934",
+    "result": "skipped",
+    "tested_at": "2026-12-13T15:24:50.258Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/49127462717"
   }
 }
