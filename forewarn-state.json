@@ -3046,5 +3046,17 @@
     "result": "skipped",
     "tested_at": "2026-12-13T15:24:50.258Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/49127462717"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18786|0093b7592bc553e148458fb6c347bf09408a12f4": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18786,
+    "pr_sha": "0093b7592bc553e148458fb6c347bf09408a12f4",
+    "pr_title": "fix: Resolve exports of Flow enums and dotted TS namespaces",
+    "pr_url": "https://github.com/babel/babel/pull/18786",
+    "result": "skipped",
+    "tested_at": "2026-12-14T16:45:55.124Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/49338809922"
   }
 }
