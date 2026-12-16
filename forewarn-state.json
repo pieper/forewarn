@@ -3070,5 +3070,17 @@
     "result": "skipped",
     "tested_at": "2026-12-15T21:06:05.117Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/49647284887"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18923|26acec46682efe52baf08404f3f1f8c9c6ea3861": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18923,
+    "pr_sha": "26acec46682efe52baf08404f3f1f8c9c6ea3861",
+    "pr_title": "fix: convert the computed key of  and logical assignments once",
+    "pr_url": "https://github.com/babel/babel/pull/18923",
+    "result": "skipped",
+    "tested_at": "2026-12-16T13:06:18.495Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/49803453314"
   }
 }
