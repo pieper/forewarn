@@ -3082,5 +3082,17 @@
     "result": "skipped",
     "tested_at": "2026-12-16T13:06:18.495Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/49803453314"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18822|365038aa8f2fa2dfa7275aa73b7d7c2915a107d4": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18822,
+    "pr_sha": "365038aa8f2fa2dfa7275aa73b7d7c2915a107d4",
+    "pr_title": "fix(plugin-transform-modules-systemjs): preserve explicit exports alongside star re-exports",
+    "pr_url": "https://github.com/babel/babel/pull/18822",
+    "result": "skipped",
+    "tested_at": "2026-12-17T07:59:31.186Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/50005561666"
   }
 }
