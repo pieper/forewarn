@@ -3094,5 +3094,17 @@
     "result": "skipped",
     "tested_at": "2026-12-17T07:59:31.186Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/50005561666"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18666|0b40ce1e1485a21d03579af10d9c91f43e26167f": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18666,
+    "pr_sha": "0b40ce1e1485a21d03579af10d9c91f43e26167f",
+    "pr_title": "Try using AWS Spot Instances for benchmark",
+    "pr_url": "https://github.com/babel/babel/pull/18666",
+    "result": "skipped",
+    "tested_at": "2026-12-18T07:42:12.110Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/50250067850"
   }
 }
