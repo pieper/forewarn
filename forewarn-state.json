@@ -3106,5 +3106,17 @@
     "result": "skipped",
     "tested_at": "2026-12-18T07:42:12.110Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/50250067850"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18889|ddbd67ac4d63b7db45c7cdfeed8a9c413e1c0651": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18889,
+    "pr_sha": "ddbd67ac4d63b7db45c7cdfeed8a9c413e1c0651",
+    "pr_title": "feat(parser): parse TS private names in type queries",
+    "pr_url": "https://github.com/babel/babel/pull/18889",
+    "result": "skipped",
+    "tested_at": "2026-12-19T07:21:44.786Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/50459276886"
   }
 }
