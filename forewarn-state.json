@@ -3118,5 +3118,17 @@
     "result": "skipped",
     "tested_at": "2026-12-19T07:21:44.786Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/50459276886"
+  },
+  "dcmjs-org/dcmjs|babel/babel|17486|c2471270b03a1c1323b4c75c0a72c106ed252915": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 17486,
+    "pr_sha": "c2471270b03a1c1323b4c75c0a72c106ed252915",
+    "pr_title": "Allow running tests in child processes",
+    "pr_url": "https://github.com/babel/babel/pull/17486",
+    "result": "skipped",
+    "tested_at": "2026-12-20T07:32:03.735Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/50596722864"
   }
 }
