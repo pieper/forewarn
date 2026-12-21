@@ -3130,5 +3130,17 @@
     "result": "skipped",
     "tested_at": "2026-12-20T07:32:03.735Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/50596722864"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18938|299c2485e8c2718b1acc04f1d3401525f71b9bb6": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18938,
+    "pr_sha": "299c2485e8c2718b1acc04f1d3401525f71b9bb6",
+    "pr_title": "perf(traverse): general improvement",
+    "pr_url": "https://github.com/babel/babel/pull/18938",
+    "result": "skipped",
+    "tested_at": "2026-12-21T08:19:20.780Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/50758833201"
   }
 }
