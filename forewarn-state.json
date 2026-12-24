@@ -3166,5 +3166,17 @@
     "result": "skipped",
     "tested_at": "2026-12-23T08:14:33.533Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/51284033730"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18746|cdd188f66618de10cb478bd0036989a5979d0807": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18746,
+    "pr_sha": "cdd188f66618de10cb478bd0036989a5979d0807",
+    "pr_title": "Use allowlist of supported methods for evaluation",
+    "pr_url": "https://github.com/babel/babel/pull/18746",
+    "result": "skipped",
+    "tested_at": "2026-12-24T08:12:28.448Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/51542936482"
   }
 }
