@@ -3178,5 +3178,17 @@
     "result": "skipped",
     "tested_at": "2026-12-24T08:12:28.448Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/51542936482"
+  },
+  "dcmjs-org/dcmjs|babel/babel|16786|e6de62400f071e640b42ffafd448bab5cc5dcc4d": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 16786,
+    "pr_sha": "e6de62400f071e640b42ffafd448bab5cc5dcc4d",
+    "pr_title": "Fix import relative path",
+    "pr_url": "https://github.com/babel/babel/pull/16786",
+    "result": "skipped",
+    "tested_at": "2026-12-25T08:30:21.324Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/51755402870"
   }
 }
