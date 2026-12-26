@@ -3190,5 +3190,17 @@
     "result": "skipped",
     "tested_at": "2026-12-25T08:30:21.324Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/51755402870"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18784|8ff9ab1e0e6cbb10c5c5c54ef665590749e96794": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18784,
+    "pr_sha": "8ff9ab1e0e6cbb10c5c5c54ef665590749e96794",
+    "pr_title": "Implement non-shared structs transform",
+    "pr_url": "https://github.com/babel/babel/pull/18784",
+    "result": "skipped",
+    "tested_at": "2026-12-26T08:04:50.196Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/51919214973"
   }
 }
