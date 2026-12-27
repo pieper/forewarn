@@ -3202,5 +3202,17 @@
     "result": "skipped",
     "tested_at": "2026-12-26T08:04:50.196Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/51919214973"
+  },
+  "dcmjs-org/dcmjs|toji/gl-matrix|509|ec3bb85ba860be3367043e6ebd97188aba6f46b8": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "toji/gl-matrix",
+    "dep_package": "gl-matrix",
+    "pr_number": 509,
+    "pr_sha": "ec3bb85ba860be3367043e6ebd97188aba6f46b8",
+    "pr_title": "Sample vec4.random uniformly across all four axes",
+    "pr_url": "https://github.com/toji/gl-matrix/pull/509",
+    "result": "skipped",
+    "tested_at": "2026-12-27T08:06:07.555Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/52078897178"
   }
 }
