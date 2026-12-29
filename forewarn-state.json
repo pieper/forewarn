@@ -3226,5 +3226,17 @@
     "result": "skipped",
     "tested_at": "2026-12-28T09:15:50.263Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/52264028247"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18905|afb09ad152c911a2800d700ce4bfadaf2b0b1481": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18905,
+    "pr_sha": "afb09ad152c911a2800d700ce4bfadaf2b0b1481",
+    "pr_title": "ci: build and publish old JavaScript engine images",
+    "pr_url": "https://github.com/babel/babel/pull/18905",
+    "result": "skipped",
+    "tested_at": "2026-12-29T09:01:40.107Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/52486765350"
   }
 }
