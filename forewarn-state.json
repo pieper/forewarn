@@ -3250,5 +3250,17 @@
     "result": "skipped",
     "tested_at": "2026-12-30T08:56:19.035Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/52716072271"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18705|ec593683dddf683289d63faf2c5ad5cccd83c1ba": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18705,
+    "pr_sha": "ec593683dddf683289d63faf2c5ad5cccd83c1ba",
+    "pr_title": "fix: improve struct declarations handling in other packages",
+    "pr_url": "https://github.com/babel/babel/pull/18705",
+    "result": "skipped",
+    "tested_at": "2026-12-31T08:54:43.286Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/52934908486"
   }
 }
