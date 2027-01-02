@@ -3274,5 +3274,17 @@
     "result": "skipped",
     "tested_at": "2027-01-01T09:12:53.057Z",
     "run_url": "https://github.com/pieper/forewarn/actions/runs/53117643237"
+  },
+  "dcmjs-org/dcmjs|babel/babel|18999|b315fc8324256d06975ab44e598d33304caf4384": {
+    "watched_repo": "dcmjs-org/dcmjs",
+    "dep_repo": "babel/babel",
+    "dep_package": "@babel/runtime-corejs3",
+    "pr_number": 18999,
+    "pr_sha": "b315fc8324256d06975ab44e598d33304caf4384",
+    "pr_title": "fix(traverse): skip queued descendants of replaced ancestors",
+    "pr_url": "https://github.com/babel/babel/pull/18999",
+    "result": "skipped",
+    "tested_at": "2027-01-02T08:45:11.885Z",
+    "run_url": "https://github.com/pieper/forewarn/actions/runs/53273920023"
   }
 }
